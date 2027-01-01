@@ -3,14 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>AgenticPane: all your coding agents in one window</title>
-    <meta name="description" content="Run Claude Code, Codex and other coding agents side by side, with the tools and logins you already have. See which one needs you. Free." />
+    <title>AgenticPane: your coding agents, on all your computers</title>
+    <meta name="description" content="See, answer and start Claude Code, Codex and GitHub Copilot on all your computers, from your desk, your iPad or your phone. Free for Windows and Mac." />
     <link rel="canonical" href="https://agenticpane.com/" />
     <meta name="theme-color" content="#FFB000" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://agenticpane.com/" />
     <meta property="og:title" content="AgenticPane" />
-    <meta property="og:description" content="All your coding agents in one window. Free." />
+    <meta property="og:description" content="Your coding agents, on all your computers, in one place. Free for Windows and Mac." />
     <meta property="og:image" content="https://agenticpane.com/og.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -26,24 +26,80 @@
       <header class="wrap flex items-center justify-between gap-4 py-5">
         <a href="/" aria-label="AgenticPane, home"><img src="../../images/AgenticPane-Logo-Pack/logos/svg/wordmark-mono-black.svg" alt="AgenticPane" width="200" height="38" /></a>
         <nav class="flex items-center gap-6 font-semibold" aria-label="Main">
-          <a class="link link-hover hidden sm:inline" href="#next">What comes next</a>
-          <a class="link link-hover" href="https://wize.works">WizeWorks</a>
+          <a class="link link-hover hidden sm:inline" href="#private">Security</a>
+          <a class="link link-hover hidden sm:inline" href="/support">Support</a>
+          <a class="link link-hover" href="https://app.agenticpane.com">Sign in</a>
         </nav>
       </header>
 
-      <main id="main" class="wrap pt-12 pb-44 sm:pt-20 sm:pb-64">
-        <h1 class="text-hero max-w-4xl font-extrabold">All your coding agents in one window.</h1>
+      <main id="main" class="wrap pt-12 pb-44 sm:pt-16 sm:pb-80">
+        <h1 class="text-hero max-w-5xl font-extrabold">Your coding agents, on all your computers, in one place.</h1>
         <p class="mt-6 max-w-2xl text-lg sm:text-xl">
-          Run Claude Code, Codex and other tools side by side. Use the logins you already have. See at once which one needs you.
+          Claude Code, Codex and GitHub Copilot work on your own machines. You see who is busy, who is done and who needs you, and answer from wherever you are.
         </p>
         <div class="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
-          <a class="btn btn-secondary btn-lg" href="#demo">Try the demo</a>
-          <span class="font-semibold">Free. The Windows download comes soon.</span>
+          <a class="btn btn-secondary btn-lg" href="https://app.agenticpane.com">Get AgenticPane</a>
+          <span class="font-semibold">Free, for Windows and Mac.</span>
         </div>
       </main>
     </div>
 
-    <section class="wrap -mt-36 sm:-mt-52" aria-label="Demo of the app">
+    <div class="wrap -mt-36 sm:-mt-64">
+      <img src="/shots/fleet.webp" width="2400" height="1500" alt="The Fleet screen: 18 agents on three computers as colored cards. Two orange cards at the front have a question, with the buttons Yes and No." class="shot" fetchpriority="high" />
+      <p class="mt-4 text-center">Fleet: 18 agents, three computers. The two that wait for you come first.</p>
+    </div>
+
+    <section class="wrap grid items-center gap-12 py-20 sm:py-28 md:grid-cols-[3fr_2fr]" aria-labelledby="away">
+      <div>
+        <h2 id="away" class="h2">Leave your desk. Keep the work going.</h2>
+        <p class="lead">An agent that waits for a Yes can wait all afternoon. With AgenticPane you read its question on your phone or tablet, answer, and it goes on.</p>
+        <ul class="points">
+          <li><strong>In any browser, today.</strong> Open app.agenticpane.com on your iPad, your phone or another computer.</li>
+          <li><strong>iPhone, iPad and Apple Watch apps are coming</strong> to the App Store, with a notification when an agent needs you.</li>
+          <li><strong>Start new work from anywhere.</strong> Pick a computer, a project and a tool, and say what to do. It runs there, not on the device in your hand.</li>
+        </ul>
+      </div>
+      <div class="relative mx-auto w-full max-w-80 pb-10">
+        <img src="/shots/phone.webp" width="720" height="1564" alt="AgenticPane on an iPhone, with a question from an agent at the top." class="shot device rounded-[2.6rem]" loading="lazy" />
+        <img src="/shots/watch.webp" width="416" height="496" loading="lazy" alt="AgenticPane on an Apple Watch: Run this command? Yes or No." class="watch" />
+        <p class="absolute right-0 -bottom-1 text-sm">The iPhone and Apple Watch apps</p>
+      </div>
+    </section>
+
+    <section data-theme="dark" class="bg-base-100 py-20 sm:py-28" aria-labelledby="terms-title">
+      <div class="wrap">
+        <h2 id="terms-title" class="h2">At your desk, real terminals side by side.</h2>
+        <p class="lead">These are the real Claude Code, Codex and Copilot, with the logins you already have. AgenticPane never asks for an API key. Any other command line tool runs next to them.</p>
+        <div class="mt-10"><img src="/shots/terminals-dark.webp" width="2400" height="1500" alt="Four terminals side by side. Claude Code asks to run a command, Codex works, another Claude Code is done, and a plain terminal runs a server." class="shot" loading="lazy" /></div>
+        <dl class="mt-10 grid gap-8 text-lg md:grid-cols-3">
+          <div><dt class="text-xl font-bold">Close it, and the work goes on</dt><dd class="mt-1">Agents run apart from the window. Open it again, and all is where you left it.</dd></div>
+          <div><dt class="text-xl font-bold">A window for each project</dt><dd class="mt-1">Drag a project to your second screen and back. Its agents do not stop.</dd></div>
+          <div><dt class="text-xl font-bold">See what your plan has left</dt><dd class="mt-1">Tokens and plan limits, where your tools report them.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="wrap py-20 sm:py-28" aria-labelledby="open-title">
+      <div class="grid items-center gap-10 lg:grid-cols-[2fr_3fr]">
+        <div>
+          <h2 id="open-title" class="h2">Open any agent, on any machine.</h2>
+          <p class="lead">One click shows its live terminal. Type in it, answer, stop it, or go on to the next question.</p>
+        </div>
+        <img src="/shots/window.webp" width="2120" height="1300" alt="The live terminal of an agent on another computer, open over the Fleet screen, with its question and the buttons Yes and No." class="shot" loading="lazy" />
+      </div>
+      <div class="mt-20 grid items-center gap-10 sm:mt-28 lg:grid-cols-[3fr_2fr]">
+        <img src="/shots/changes.webp" width="2400" height="1500" alt="The changes of one agent: a list of six files, and the old and new lines of one of them." class="shot order-last lg:order-first" loading="lazy" />
+        <div>
+          <h2 class="h2">Ten agents, one project, no mess.</h2>
+          <p class="lead">Give an agent its own copy of the project, on its own branch. Read every line it changed, then land it on your branch or open a pull request. AgenticPane tells you when two agents changed the same file.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-base-200 py-20 sm:py-28" aria-labelledby="try">
+      <div class="wrap">
+        <h2 id="try" class="h2">Try it here.</h2>
+        <p class="mt-4 mb-8 text-lg" id="hint">One agent has a question. Press Yes.</p>
       <div data-theme="dark" class="overflow-hidden rounded-box border border-base-300 shadow-2xl" id="demo">
         <div class="flex h-12 items-center justify-between gap-4 bg-base-200 px-4 text-sm">
           <img src="../../images/AgenticPane-Logo-Pack/marks/svg/mark-amber.svg" alt="" width="28" height="28" />
@@ -103,60 +159,54 @@
           <span class="flex items-center gap-2"><span class="status status-sm status-success"></span><span data-count="Completed">1 completed</span></span>
         </div>
       </div>
-      <p class="mt-4 text-center" id="hint">This is a demo. One agent has a question. Press Yes.</p>
+      </div>
     </section>
 
-    <section class="wrap py-20 sm:py-28" aria-labelledby="what">
-      <h2 id="what" class="max-w-3xl text-3xl font-extrabold tracking-tight sm:text-5xl">You stop looking for the agent that waits.</h2>
-      <dl class="mt-12 divide-y divide-base-300 border-y border-base-300">
-        <div class="grid gap-2 py-7 md:grid-cols-[2fr_3fr] md:gap-10">
-          <dt class="text-xl font-bold">It tells you who needs you</dt>
-          <dd class="text-lg">Each agent shows one word: Running, Needs input or Completed. Windows sends you an alert. You answer Yes or No without a search through ten terminals.</dd>
-        </div>
-        <div class="grid gap-2 py-7 md:grid-cols-[2fr_3fr] md:gap-10">
-          <dt class="text-xl font-bold">Your tools, your logins</dt>
-          <dd class="text-lg">AgenticPane starts the real Claude Code and the real Codex on your computer. It never asks for an API key. Any other command line tool runs in a plain terminal.</dd>
-        </div>
-        <div class="grid gap-2 py-7 md:grid-cols-[2fr_3fr] md:gap-10">
-          <dt class="text-xl font-bold">Each project can have its own window</dt>
-          <dd class="text-lg">Drag a project to your second screen. Drag it back when you are done. The agents in it do not stop.</dd>
-        </div>
-        <div class="grid gap-2 py-7 md:grid-cols-[2fr_3fr] md:gap-10">
-          <dt class="text-xl font-bold">Close it, and the work goes on</dt>
-          <dd class="text-lg">The agents run apart from the window. Close the app or let it crash. Open it again, and all is where you left it.</dd>
-        </div>
-      </dl>
+    <section id="private" class="wrap grid gap-10 py-20 sm:py-28 md:grid-cols-[2fr_3fr]" aria-labelledby="private-title">
+      <h2 id="private-title" class="h2">Your work stays yours.</h2>
+      <ul class="points mt-0!">
+        <li><strong>It runs on your computers.</strong> Your code and your agents stay there. We do not keep a copy.</li>
+        <li><strong>Encrypted from end to end.</strong> What goes between your devices passes through our server, and the server does not have the keys.</li>
+        <li><strong>You let in each device.</strong> Compare a code, then choose what it may do: only look, answer, type, start or stop.</li>
+        <li><strong>Off until you turn it on.</strong> Without remote access, AgenticPane works on one computer and needs no connection to ours.</li>
+        <li><a class="link font-bold" href="/security">How the security works</a></li>
+      </ul>
     </section>
 
-    <section id="next" class="bg-base-200 py-20 sm:py-28" aria-labelledby="next-title">
-      <div class="wrap grid gap-10 md:grid-cols-[2fr_3fr]">
-        <div>
-          <h2 id="next-title" class="text-3xl font-extrabold tracking-tight sm:text-4xl">What comes next</h2>
-          <p class="mt-4 text-lg">We build in this order. We do not promise dates.</p>
-        </div>
-        <ol class="grid gap-7 text-lg">
-          <li><strong class="block text-xl font-bold">1. A copy of the project for each agent</strong> Ten agents can work on one project and not touch each other's files.</li>
-          <li><strong class="block text-xl font-bold">2. All your computers together</strong> Start work on another computer, and get the result back.</li>
-          <li><strong class="block text-xl font-bold">3. Your phone</strong> Answer a question, or start new work, when you are not at your desk.</li>
-          <li><strong class="block text-xl font-bold">4. Linux and Mac downloads</strong> We test on Linux already. Windows comes first.</li>
+    <section class="bg-primary py-20 text-primary-content sm:py-28" aria-labelledby="get">
+      <div class="wrap">
+        <h2 id="get" class="h2 max-w-3xl">Put it on the computer that does the work.</h2>
+        <ol class="mt-10 grid gap-8 text-lg md:grid-cols-3">
+          <li><strong class="block text-xl font-bold">1. Get the app</strong> Sign in at app.agenticpane.com and download it for Windows 10 or 11, or a Mac with an Apple chip.</li>
+          <li><strong class="block text-xl font-bold">2. Open a project</strong> It finds Claude Code, Codex and Copilot if you have them. Start one, or ten.</li>
+          <li><strong class="block text-xl font-bold">3. Turn on remote access</strong> Do it in the settings, then open app.agenticpane.com on your other devices.</li>
         </ol>
+        <a class="btn btn-secondary btn-lg mt-10" href="https://app.agenticpane.com">Get AgenticPane</a>
       </div>
     </section>
 
     <section class="wrap grid gap-10 py-20 sm:py-28 md:grid-cols-[2fr_3fr]" aria-labelledby="ask-title">
-      <h2 id="ask-title" class="text-3xl font-extrabold tracking-tight sm:text-4xl">Questions</h2>
+      <h2 id="ask-title" class="h2">Questions</h2>
       <div class="grid gap-8 text-lg">
         <div>
           <h3 class="text-xl font-bold">What does it cost?</h3>
-          <p class="mt-1">Nothing. You pay only for the plans you already have with Anthropic, OpenAI or others.</p>
-        </div>
-        <div>
-          <h3 class="text-xl font-bold">Why is it free?</h3>
-          <p class="mt-1">WizeWorks makes tools for people who build software. If you like this one, we hope you look at the others.</p>
+          <p class="mt-1">Nothing now. You pay only for the plans you already have with Anthropic, OpenAI, GitHub or others.</p>
         </div>
         <div>
           <h3 class="text-xl font-bold">Does it send my code to you?</h3>
-          <p class="mt-1">No. AgenticPane sends us nothing. Your agents talk to their own companies, the same as when you start them in a normal terminal.</p>
+          <p class="mt-1">No. It stays on your computer. With remote access on, what you see and type passes through our server encrypted, and we do not have the keys. Your agents talk to their own companies, the same as in a normal terminal. Our <a class="link" href="/privacy">privacy policy</a> says what we keep for your account.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold">Which questions can I answer with Yes or No?</h3>
+          <p class="mt-1">Those of Claude Code and Codex, such as running a command or changing a file. A list of choices, and everything from GitHub Copilot, you answer in the terminal, also from another device if you let it type.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold">Does my computer have to stay on?</h3>
+          <p class="mt-1">Yes, the one where the agents work. AgenticPane can keep it awake and start by itself when you log in.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold">Why does Windows show a warning?</h3>
+          <p class="mt-1">The Windows installer does not have a paid certificate yet, so Windows does not know it. The Mac app is signed by WizeWorks LLC and checked by Apple.</p>
         </div>
       </div>
     </section>
@@ -171,8 +221,9 @@
         </ul>
         <footer class="mt-20 flex flex-wrap items-end justify-between gap-6 border-t border-base-300 pt-8 text-sm">
           <div class="max-w-xl">
-            <p>© 2026 WizeWorks LLC. Made by <a class="link" href="https://wize.works">wize.works</a>.</p>
-            <p class="ink-idle mt-2">Claude Code is made by Anthropic. Codex is made by OpenAI. They do not make or check AgenticPane.</p>
+            <!--legal-links-->
+            <p class="mt-5">© 2026-2027 WizeWorks LLC. Made by <a class="link" href="https://wize.works">wize.works</a>.</p>
+            <p class="ink-idle mt-2">Claude Code is a product of Anthropic, Codex of OpenAI, and GitHub Copilot of GitHub. Their names belong to them. They do not make, sponsor or endorse AgenticPane.</p>
           </div>
           <img src="../../images/AgenticPane-Logo-Pack/logos/svg/wordmark-color-dark.svg" alt="AgenticPane" width="200" height="38" />
         </footer>

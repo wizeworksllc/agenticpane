@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @import "@agenticpane/brand/theme.css";
 @source "../*.html";
+@source "../*/index.html";
+@source "../partials.ts";
 
 html {
   scroll-behavior: smooth;
@@ -32,6 +34,99 @@ p {
 }
 
 @layer components {
+  /* ---- Terms, privacy and the other pages of text ---- */
+  .legal {
+    @apply max-w-3xl py-14 text-lg leading-relaxed sm:py-20;
+  }
+  .legal h1 {
+    @apply text-4xl font-extrabold tracking-tight sm:text-6xl;
+  }
+  .legal h2 {
+    @apply mt-12 scroll-mt-6 text-2xl font-extrabold tracking-tight;
+  }
+  .legal :is(p, ul, table) {
+    @apply mt-4;
+  }
+  .legal ul {
+    @apply list-disc space-y-2 pl-6;
+  }
+  .legal .date {
+    @apply text-base;
+  }
+  .legal .lead {
+    @apply text-xl;
+  }
+  .legal a:not(.btn) {
+    @apply underline underline-offset-4;
+  }
+  .legal .key {
+    @apply mt-6 rounded-box bg-primary p-5 text-primary-content;
+  }
+  .legal .key > p:first-child {
+    @apply mt-0;
+  }
+  .legal .caps {
+    @apply font-bold;
+  }
+  .legal nav ol {
+    @apply mt-8 list-inside list-decimal border-y border-base-300 py-5 text-base sm:columns-2;
+  }
+  .legal nav li {
+    @apply py-1;
+  }
+  .legal table {
+    @apply block w-full border-collapse overflow-x-auto text-base;
+  }
+  .legal :is(th, td) {
+    @apply min-w-40 border-b border-base-300 py-3 pr-5 text-left align-top;
+  }
+  /* On a phone, each row is a small block: what, why, how long. */
+  @media (width < 40rem) {
+    .legal :is(table, tbody, tr, td) {
+      display: block;
+    }
+    .legal thead {
+      display: none;
+    }
+    .legal tr {
+      @apply border-b border-base-300 py-4;
+    }
+    .legal td {
+      @apply border-0 py-1 pr-0;
+    }
+    .legal td:nth-child(2)::before {
+      content: "Why: ";
+      font-weight: 700;
+    }
+    .legal td:nth-child(3)::before {
+      content: "How long: ";
+      font-weight: 700;
+    }
+  }
+
+  .h2 {
+    @apply max-w-4xl text-3xl font-extrabold tracking-tight sm:text-5xl;
+  }
+  .lead {
+    @apply mt-5 max-w-3xl text-lg sm:text-xl;
+  }
+  .points {
+    @apply mt-8 grid gap-5 text-lg;
+  }
+  .points strong {
+    @apply block text-xl;
+  }
+  /* ---- Pictures of the app ---- */
+  .shot {
+    @apply h-auto w-full rounded-box border border-base-300 shadow-2xl;
+  }
+  .shot.device {
+    @apply rounded-[2.6rem] border-8 border-neutral;
+  }
+  .watch {
+    @apply absolute -bottom-2 -left-10 h-auto w-40 rounded-[2.2rem] border-8 border-neutral shadow-2xl max-sm:-left-4 max-sm:w-32;
+  }
+
   /* ---- The small copy of the app ---- */
   .pane {
     @apply flex min-w-0 flex-col overflow-hidden rounded-box border-2 border-base-300 bg-base-100;
